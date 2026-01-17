@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #020617;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 42px;
+}
+
+.nav a {
+  color: #e5e7eb;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  gap: 40px;
+  padding: 70px;
+  align-items: center;
+}
+
+.hero-img img {
+  max-width: 420px;
+}
+
+.btn {
+  padding: 12px 22px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.page {
+  padding: 70px;
+}
+
+.service img,
+.project img {
+  max-width: 160px;
+  margin-bottom: 15px;
+}
+
+.service, .project {
+  background: #020617;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.reviews {
+  padding: 60px;
+}
+
+.review-card {
+  background: #020617;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.review-card img {
+  width: 55px;
+  border-radius: 50%;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #020617;
+}
